@@ -1,0 +1,58 @@
+.stm-table-wrapper {
+    overflow-x: auto;
+    margin: 24px 0;
+    border-radius: 12px;
+    box-shadow: 0 9px 20px rgba(8, 34, 70, 0.12);
+    background: linear-gradient(135deg, #eef2ff 0%, #f8f7ff 100%);
+    padding: 12px;
+}
+
+.stm-student-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: inset 0 0 0 1px rgba(41, 52, 98, 0.12);
+}
+
+.stm-student-table th,
+.stm-student-table td {
+    border: none;
+    padding: 14px 16px;
+    text-align: left;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: #1f3059;
+}
+
+.stm-student-table thead th {
+    background: linear-gradient(90deg, #5b8def 0%, #3f65d5 100%);
+    color: #ffffff;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.stm-student-table tbody tr {
+    background: linear-gradient(90deg, #ffffff 0%, #f0f4ff 100%);
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.stm-student-table tbody tr:nth-child(even) {
+    background: linear-gradient(90deg, #f7f8ff 0%, #e7effe 100%);
+}
+
+.stm-student-table tbody tr:hover {
+    transform: translateX(4px);
+    background: linear-gradient(90deg, #d8e3ff 0%, #d2dcff 100%);
+}
+
+.stm-student-table tbody td {
+    border-top: 1px solid rgba(92, 109, 177, 0.18);
+}
+
+.stm-student-table tbody tr:last-child td {
+    border-bottom: 1px solid rgba(92, 109, 177, 0.25);
+}
+
